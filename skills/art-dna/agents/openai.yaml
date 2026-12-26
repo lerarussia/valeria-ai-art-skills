@@ -1,0 +1,11 @@
+interface:
+  display_name: Art DNA
+  short_description: Compare an artistic idea with documented precedents
+  default_prompt: Check my artistic idea against documented precedents and compare their methods and visitor experiences.
+policy:
+  products:
+    - chatgpt
+    - codex
+    - api
+    - atlas
+  allow_implicit_invocation: true
